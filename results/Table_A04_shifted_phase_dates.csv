@@ -1,0 +1,19 @@
+Market,Scenario,Phase,Start,End,N
+Cocoa,Base,Pre-boom,2023-01-01,2023-08-31,173
+Cocoa,Base,Boom,2023-09-01,2024-12-31,344
+Cocoa,Base,Bust,2025-01-01,2026-04-30,343
+Cocoa,-1 month,Pre-boom,2023-01-01,2023-07-31,150
+Cocoa,-1 month,Boom,2023-08-01,2024-11-30,346
+Cocoa,-1 month,Bust,2024-12-01,2026-04-30,364
+Cocoa,+1 month,Pre-boom,2023-01-01,2023-09-30,194
+Cocoa,+1 month,Boom,2023-10-01,2025-01-31,345
+Cocoa,+1 month,Bust,2025-02-01,2026-04-30,321
+Coffee,Base,Pre-boom,2023-01-01,2023-12-31,258
+Coffee,Base,Boom,2024-01-01,2025-02-28,301
+Coffee,Base,Bust,2025-03-01,2026-04-30,301
+Coffee,-1 month,Pre-boom,2023-01-01,2023-11-30,238
+Coffee,-1 month,Boom,2023-12-01,2025-01-31,301
+Coffee,-1 month,Bust,2025-02-01,2026-04-30,321
+Coffee,+1 month,Pre-boom,2023-01-01,2024-01-31,280
+Coffee,+1 month,Boom,2024-02-01,2025-03-31,300
+Coffee,+1 month,Bust,2025-04-01,2026-04-30,280

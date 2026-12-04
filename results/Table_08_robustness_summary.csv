@@ -1,0 +1,8 @@
+Exercise,Chronos-2,TimesFM-2.5,HAR-BC MCS p-value
+Phase dates (Base),0.882** (0.035),0.921** (0.024),0.130
+Phase dates (-1 month),0.908 (0.118),0.917** (0.035),0.159
+Phase dates (+1 month),0.900* (0.075),0.966 (0.430),0.295
+Horizon (5 days),1.090 (0.182),1.045 (0.499),1.000
+Horizon (10 days),1.006 (0.932),1.040 (0.551),1.000
+Context (512 days),1.287* (0.054),1.072 (0.229),—
+"Rolling 1,024-day HAR-BC as benchmark",1.289 (0.033),1.345 (0.040),—

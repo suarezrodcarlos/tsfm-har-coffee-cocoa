@@ -1,0 +1,10 @@
+Model,Family,Information used,Estimation
+RW,Naive benchmark,Own volatility over the previous 21 days,None
+HAR,Econometric,"Own volatility at 5, 21 and 63 days","OLS, expanding window"
+HAR-BC,Econometric,Same as HAR,"OLS, expanding window, log-normal variance bias correction"
+HAR-X,Econometric,HAR predictors + covariates,"OLS, expanding window"
+LightGBM-X,Machine learning,HAR predictors + covariates,"Gradient boosting, expanding window"
+Chronos-Bolt,Foundation model,Own volatility history,"Pretrained, zero-shot"
+Chronos-2,Foundation model,Own volatility history,"Pretrained, zero-shot"
+Chronos-2-X,Foundation model,Own volatility history + 4 covariates,"Pretrained, zero-shot"
+TimesFM-2.5,Foundation model,Own volatility history,"Pretrained, zero-shot"

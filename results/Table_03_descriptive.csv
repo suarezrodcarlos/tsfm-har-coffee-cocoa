@@ -1,0 +1,9 @@
+Market,Period,N,Mean return (% ann.),Volatility (% ann.),Skewness,Excess kurtosis,Minimum price,Maximum price
+Cocoa,Estimation (2007–2022),"3,989",4.54,28.51,-0.16,2.25,"1,578","3,774"
+Cocoa,Pre-boom,170,49.56,20.71,-0.22,0.55,"2,564","3,606"
+Cocoa,Boom,337,133.89,55.72,-0.54,3.75,"3,400","12,565"
+Cocoa,Bust,357,-68.56,56.67,-0.09,1.17,"2,798","11,745"
+Coffee,Estimation (2007–2022),"3,989",-3.97,31.76,0.13,1.78,86.65,304.90
+Coffee,Pre-boom,253,21.28,34.23,0.22,0.31,143.90,209.55
+Coffee,Boom,296,57.06,35.22,-0.12,0.40,179.20,438.90
+Coffee,Bust,315,-20.16,36.10,-0.26,0.35,265.60,432.35

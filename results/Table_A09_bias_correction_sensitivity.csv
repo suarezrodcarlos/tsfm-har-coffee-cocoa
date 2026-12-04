@@ -1,0 +1,33 @@
+Market,Period,Model,vs Variance-consistent (+s²),vs Volatility-level (+s²/2),vs Smearing estimator
+Cocoa,Full period,HAR,1.184** (0.001),1.093** (<0.001),1.199** (0.002)
+Cocoa,Full period,HAR-BC,—,0.924** (0.003),1.013** (0.007)
+Cocoa,Full period,HAR-BC-half,1.083** (0.003),—,1.097** (0.004)
+Cocoa,Full period,HAR-BC-smear,0.987** (0.007),0.912** (0.004),—
+Cocoa,Full period,Chronos-Bolt,1.164** (0.021),1.075 (0.311),1.180** (0.012)
+Cocoa,Full period,Chronos-2,1.215** (0.021),1.122* (0.097),1.231** (0.017)
+Cocoa,Full period,Chronos-2-X,1.075 (0.342),0.993 (0.931),1.089 (0.257)
+Cocoa,Full period,TimesFM-2.5,1.090 (0.315),1.006 (0.941),1.104 (0.250)
+Cocoa,Boom,HAR,1.196** (0.006),1.095** (0.004),1.213** (0.006)
+Cocoa,Boom,HAR-BC,—,0.916** (0.008),1.015** (0.012)
+Cocoa,Boom,HAR-BC-half,1.092** (0.008),—,1.108** (0.009)
+Cocoa,Boom,HAR-BC-smear,0.985** (0.012),0.903** (0.009),—
+Cocoa,Boom,Chronos-Bolt,1.094 (0.263),1.003 (0.976),1.111 (0.191)
+Cocoa,Boom,Chronos-2,1.282** (0.022),1.174* (0.063),1.301** (0.019)
+Cocoa,Boom,Chronos-2-X,1.008 (0.937),0.924 (0.496),1.023 (0.823)
+Cocoa,Boom,TimesFM-2.5,1.087 (0.474),0.996 (0.972),1.103 (0.404)
+Coffee,Full period,HAR,1.196** (0.007),1.112** (0.001),1.204** (0.009)
+Coffee,Full period,HAR-BC,—,0.930** (0.035),1.007 (0.153)
+Coffee,Full period,HAR-BC-half,1.075** (0.035),—,1.082** (0.042)
+Coffee,Full period,HAR-BC-smear,0.993 (0.153),0.924** (0.042),—
+Coffee,Full period,Chronos-Bolt,1.135 (0.130),1.056 (0.485),1.142 (0.119)
+Coffee,Full period,Chronos-2,1.004 (0.919),0.934 (0.226),1.011 (0.794)
+Coffee,Full period,Chronos-2-X,1.249** (<0.001),1.163** (0.007),1.258** (<0.001)
+Coffee,Full period,TimesFM-2.5,1.024 (0.499),0.953 (0.354),1.031 (0.384)
+Coffee,Boom,HAR,1.197* (0.074),1.109** (0.038),1.207* (0.080)
+Coffee,Boom,HAR-BC,—,0.926 (0.136),1.008 (0.257)
+Coffee,Boom,HAR-BC-half,1.080 (0.136),—,1.089 (0.147)
+Coffee,Boom,HAR-BC-smear,0.992 (0.257),0.919 (0.147),—
+Coffee,Boom,Chronos-Bolt,1.032 (0.785),0.956 (0.667),1.041 (0.739)
+Coffee,Boom,Chronos-2,0.882** (0.035),0.817** (0.022),0.889** (0.045)
+Coffee,Boom,Chronos-2-X,1.273** (<0.001),1.179** (0.021),1.284** (<0.001)
+Coffee,Boom,TimesFM-2.5,0.921** (0.024),0.852** (0.007),0.928* (0.054)

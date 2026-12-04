@@ -1,0 +1,7 @@
+Market,Rule,Full period,Pre-boom,Boom,Bust,Realized > forecast (%),Realized > 1.25 × forecast (%)
+Cocoa,HAR-BC (reference),1.000,1.000,1.000,1.000,57.0,22.8
+Cocoa,Equal-weight average,1.059 (0.253),1.063 (0.126),1.075 (0.285),1.013 (0.861),56.2,25.1
+Cocoa,Upper envelope,0.938 (0.328),1.062 (0.043),0.894 (0.186),1.021 (0.860),50.0,18.3
+Coffee,HAR-BC (reference),1.000,1.000,1.000,1.000,52.3,14.0
+Coffee,Equal-weight average,0.993 (0.767),1.126 (0.003),0.925 (0.011),0.979 (0.577),53.1,14.1
+Coffee,Upper envelope,0.969 (0.424),1.104 (0.184),0.898 (0.065),0.959 (0.455),47.7,10.8

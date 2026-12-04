@@ -1,0 +1,11 @@
+Market,Model,QLIKE ratio vs. HAR,QLIKE ratio vs. HAR-BC
+Cocoa,HAR-BC,0.845,1.000
+Cocoa,Chronos-Bolt,0.984,1.164
+Cocoa,Chronos-2,1.027,1.215
+Cocoa,Chronos-2-X,0.908,1.075
+Cocoa,TimesFM-2.5,0.921,1.090
+Coffee,HAR-BC,0.836,1.000
+Coffee,Chronos-Bolt,0.949,1.135
+Coffee,Chronos-2,0.840,1.004
+Coffee,Chronos-2-X,1.045,1.249
+Coffee,TimesFM-2.5,0.857,1.024

@@ -1,0 +1,13 @@
+Market,Model,Accuracy,Balanced accuracy,Share of predicted increases,Share of observed increases,HAC p-value
+Cocoa,Momentum,0.540,0.512,0.617,0.622,0.821
+Cocoa,LightGBM-X,0.470,0.431,0.643,0.622,0.084
+Cocoa,Chronos-Bolt,0.471,0.427,0.660,0.622,0.132
+Cocoa,Chronos-2,0.527,0.531,0.488,0.622,0.506
+Cocoa,Chronos-2-X,0.394,0.462,0.214,0.622,0.338
+Cocoa,TimesFM-2.5,0.550,0.550,0.514,0.622,0.323
+Coffee,Momentum,0.515,0.508,0.558,0.559,0.851
+Coffee,LightGBM-X,0.460,0.466,0.445,0.559,0.434
+Coffee,Chronos-Bolt,0.566,0.535,0.770,0.559,0.362
+Coffee,Chronos-2,0.535,0.507,0.736,0.559,0.841
+Coffee,Chronos-2-X,0.512,0.550,0.185,0.559,0.127
+Coffee,TimesFM-2.5,0.483,0.505,0.312,0.559,0.890
